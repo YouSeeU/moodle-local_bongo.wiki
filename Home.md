@@ -1,5 +1,5 @@
 # Moodle Tool Bongo
-Bongo is an online video assessment tool used to enhanced, closed-loop feedback for students.
+Bongo is an online video assessment tool used to give enhanced, closed-loop feedback for students.
 
 ## Installation
 ### Prerequisites 
