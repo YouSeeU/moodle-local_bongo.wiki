@@ -9,7 +9,7 @@ To install the Bongo plugin to your Moodle, please ensure the following criteria
 
 ### Installation steps
 * Find the Moodle plugin on the Moodle store, or download this repository.
-** Package the repository using the `package_plugin.sh` script on Mac/Linux, or zip the `bongo` folder in Windows.
+    * Package the repository using the `package_plugin.sh` script on Mac/Linux, or zip the `bongo` folder in Windows.
 * Log into your Moodle as an administrator and open the Site Administration settings.
 * Navigate to Plugins and select Install Plugin.
 * Upload the zip and select Install.
