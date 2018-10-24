@@ -4,7 +4,7 @@ Bongo is a video assessment solution for soft skill development, knowledge appli
 ## Installation
 ### Prerequisites 
 To install the Bongo plugin to your Moodle, please ensure the following criteria are met:
-* Write access to \<moodle\>/admin/tool
+* Write access to \<moodle\>/mod/
 * Internet access is allowed so that the Bongo tool and synchronize with the Bongo servers.
 
 ### Installation steps
@@ -21,7 +21,7 @@ The Bongo plugin has been installed! Configuration is now required to synchroniz
 ### Configuration
 Navigate to the Bongo configuration through the Site Administration settings.
 * On the Site Administration page, click the plugins tab.
-* Under the Admin section, click on Bongo.
+* Under the Activity Modules section, click on Bongo.
 * Enter your school name
 * Enter the key provided to you by Bongo. If you do not have a key, please [Contact Bongo](https://www.bongolearn.com)
 * Enter the approximate region of the world you will be installing the plugin to.  This helps us reduce any networking latency that may occur.
