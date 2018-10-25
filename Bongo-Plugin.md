@@ -23,7 +23,7 @@ Navigate to the Bongo configuration through the Site Administration settings.
 * On the Site Administration page, click the plugins tab.
 * Under the Activity Modules section, click on Bongo.
 * Enter your school name
-* Enter the key provided to you by Bongo. If you do not have a key, please [Contact Bongo](https://www.bongolearn.com)
+* Enter the code provided to you by Bongo. If you do not have a code, please [Contact Bongo](https://www.bongolearn.com)
 * Enter the approximate region of the world you will be installing the plugin to.  This helps us reduce any networking latency that may occur.
 * Click save.
 * Continue to Bongo!
@@ -31,3 +31,17 @@ Navigate to the Bongo configuration through the Site Administration settings.
 
 ### Adding Bongo to an existing class
 The Bongo plugin uses an LTI external tool to connect to Bongo. It is available from the Add Activity/Resource button in every course.
+
+### Building the plugin
+#### Building the JavaScript (amd) directory
+[Moodle Documentation](https://docs.moodle.org/dev/Javascript_Modules) For building JavaScript libraries for plugins.
+
+Run the build script, `package.sh` which will zip the ./bongo directory into a usable plugin file.
+
+### Troubleshooting the plugin
+* Turn on [developer mode](https://docs.moodle.org/dev/Developer_Mode)
+* Point the plugin at a development server
+    * Go into the Bongo plugin directory. For example, /var/www/moodle/mod/bongo
+    * Change the constants.php file to point to a development server. The value to change is `MOD_BONGO_MOODLE_LAMBDA_ADDRESS`
+    * Watch the logs of the development server to see what request is being sent.
+
