@@ -23,6 +23,7 @@ Navigate to the Bongo configuration through the Site Administration settings.
 * On the Site Administration page, click the plugins tab.
 * Under the Activity Modules section, click on Bongo.
 * Enter your school name
+* Enter a valid email address where we can contact you.
 * Enter the code provided to you by Bongo. If you do not have a code, please [Contact Bongo](https://www.bongolearn.com)
 * Enter the approximate region of the world you will be installing the plugin to.  This helps us reduce any networking latency that may occur.
 * Click save.
