@@ -1,9 +1,10 @@
 # Moodle Bongo Plugin
-Bongo is a video assessment solution for soft skill development, knowledge application, and skill demonstration. Bongo provides four different assignment workflows and a web conferencing tool.
+Bongo is a video assessment solution for soft skill development, knowledge application, and skill demonstration. Bongo provides four different assignment workflows and a web conferencing tool. It installs a free trial but ongoing usage requires a [https://www.bongolearn.com](Bongo) subscription.
 
 ## Installation
 ### Prerequisites 
 To install the Bongo plugin to your Moodle, please ensure the following criteria are met:
+* Requires Moodle 2.7+
 * Write access to \<moodle\>/mod/
 * Internet access is allowed so that the Bongo tool and synchronize with the Bongo servers.
 
